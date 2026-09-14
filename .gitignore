@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment Variables & Secrets (DO NOT COMMIT)
+.env
+*.env
+
+# Build outputs & Logs
+dist/
+build/
+*.log
+.DS_Store
