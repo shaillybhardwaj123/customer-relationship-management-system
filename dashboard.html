@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SmartCRM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    window.addEventListener('DOMContentLoaded', function() {
+      if (window.location.hash) {
+        history.replaceState(null, null, window.location.pathname);
+      }
+      window.scrollTo(0, 0);
+    });
+  </script>
+</head>
+<body class="dashboard-body">
+  <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox" checked hidden>
+  <a class="skip-link" href="#dashboard-main">Skip to dashboard</a>
+
+  <header class="site-header dashboard-nav">
+    <div class="container navbar">
+      <div class="nav-brand-group">
+        <label for="sidebar-toggle" class="sidebar-toggle-btn" title="Toggle Sidebar Navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </label>
+        <a class="brand" href="index.html" aria-label="SmartCRM home">
+          <img class="brand-logo" src="logo.png" alt="SmartCRM logo">
+          <span>
+            <strong>SmartCRM</strong>
+            <small>Operations Dashboard</small>
+          </span>
+        </a>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#modules">Modules</a>
+        <a href="index.html#workflow">Workflow</a>
+        <a href="login.html" class="button button-secondary">Sign Out</a>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="sidebar" aria-label="Dashboard navigation">
+    <nav class="side-nav" aria-label="CRM modules">
+      <a href="#summary" class="active">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+        <span>Summary</span>
+      </a>
+      <a href="#customers">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>Customers</span>
+      </a>
+      <a href="#leads">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        <span>Leads</span>
+      </a>
+      <a href="#deals">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        <span>Deals</span>
+      </a>
+      <a href="#tasks">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>Tasks</span>
+      </a>
+      <a href="#interactions">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span>Interactions</span>
+      </a>
+    </nav>
+    <a class="button button-secondary button-wide" href="login.html">Sign Out</a>
+  </aside>
+
+  <main class="dashboard-main" id="dashboard-main">
+    <header class="dashboard-header">
+      <div>
+        <p class="eyebrow">Sales & Customer Operations</p>
+        <h1>Executive CRM Dashboard</h1>
+        <p>Real-time overview of customer accounts, sales pipeline, priority tasks, and client communications.</p>
+      </div>
+      <div class="status-board" aria-label="Dashboard status">
+        <span class="status-pill success">Live System</span>
+        <span class="status-pill warning">Q4 Active</span>
+      </div>
+    </header>
+
+    <section class="dashboard-section" id="summary" aria-labelledby="summary-title">
+      <div class="section-heading dashboard-heading">
+        <p class="eyebrow">Key Performance Indicators</p>
+        <h2 id="summary-title">Today's Overview</h2>
+      </div>
+      <div class="metric-grid">
+        <article class="metric-card">
+          <span>Total Accounts</span>
+          <strong>128</strong>
+          <small>42 Enterprise Clients</small>
+        </article>
+        <article class="metric-card">
+          <span>New Opportunities</span>
+          <strong>36</strong>
+          <small>12 High Priority</small>
+        </article>
+        <article class="metric-card">
+          <span>Active Deals</span>
+          <strong>18</strong>
+          <small>$245K Pipeline Value</small>
+        </article>
+        <article class="metric-card">
+          <span>Pending Follow-ups</span>
+          <strong>24</strong>
+          <small>8 Due Today</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="dashboard-section layout-grid" id="deals" aria-labelledby="deals-title">
+      <div>
+        <div class="section-heading dashboard-heading">
+          <p class="eyebrow">Sales Pipeline</p>
+          <h2 id="deals-title">Deal Stages & Progress</h2>
+        </div>
+        <div class="pipeline">
+          <div class="pipeline-row">
+            <span>Initial Proposal</span>
+            <div class="bar"><i class="fill-70"></i></div>
+            <strong>7</strong>
+          </div>
+          <div class="pipeline-row">
+            <span>Price Negotiation</span>
+            <div class="bar"><i class="fill-55"></i></div>
+            <strong>5</strong>
+          </div>
+          <div class="pipeline-row">
+            <span>Final Approval</span>
+            <div class="bar"><i class="fill-42"></i></div>
+            <strong>4</strong>
+          </div>
+          <div class="pipeline-row">
+            <span>Won & Closed</span>
+            <div class="bar"><i class="fill-28"></i></div>
+            <strong>2</strong>
+          </div>
+        </div>
+      </div>
+      <aside class="action-panel" aria-labelledby="priority-title">
+        <h2 id="priority-title">Action Items Required</h2>
+        <dl>
+          <div>
+            <dt>High-Value Leads</dt>
+            <dd>12 accounts need immediate team follow-up</dd>
+          </div>
+          <div>
+            <dt>Pending Client Calls</dt>
+            <dd>6 clients awaiting proposal updates</dd>
+          </div>
+          <div>
+            <dt>Contract Reviews</dt>
+            <dd>8 agreements pending final signature</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="dashboard-section" id="customers" aria-labelledby="customers-title">
+      <div class="section-heading dashboard-heading">
+        <p class="eyebrow">Customer Directory</p>
+        <h2 id="customers-title">Active Account Management</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Client Name</th>
+              <th scope="col">Industry</th>
+              <th scope="col">Account Status</th>
+              <th scope="col">Recent Activity</th>
+              <th scope="col">Next Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Acme Global Corp</td>
+              <td>Enterprise Tech</td>
+              <td><span class="status-pill success">Active</span></td>
+              <td>Product demo completed</td>
+              <td>Send contract draft</td>
+            </tr>
+            <tr>
+              <td>TechVision Solutions</td>
+              <td>Software Services</td>
+              <td><span class="status-pill neutral">In Review</span></td>
+              <td>Pricing proposal sent</td>
+              <td>Schedule review call</td>
+            </tr>
+            <tr>
+              <td>Starlight Logistics</td>
+              <td>Logistics & Supply</td>
+              <td><span class="status-pill warning">Pending</span></td>
+              <td>Requested feature update</td>
+              <td>Send status report</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="dashboard-section layout-grid" id="leads" aria-labelledby="leads-title">
+      <div>
+        <div class="section-heading dashboard-heading">
+          <p class="eyebrow">Lead Pipeline</p>
+          <h2 id="leads-title">Lead Status Register</h2>
+        </div>
+        <div class="record-list">
+          <details open>
+            <summary>New Inquiries <span>14</span></summary>
+            <p>Prospects who submitted contact forms within the last 24 hours.</p>
+          </details>
+          <details>
+            <summary>Qualified Prospects <span>10</span></summary>
+            <p>Leads with verified budget, need, and decision-making authority.</p>
+          </details>
+          <details>
+            <summary>Pending Meetings <span>12</span></summary>
+            <p>Scheduled product walkthroughs and sales presentations.</p>
+          </details>
+        </div>
+      </div>
+      <div class="task-card" id="tasks">
+        <div class="section-heading dashboard-heading">
+          <p class="eyebrow">Task Management</p>
+          <h2>Daily Task List</h2>
+        </div>
+        <ul class="task-list">
+          <li>
+            <span class="priority high">High</span>
+            <strong>Follow up with Acme Corp on contract renewal</strong>
+            <small>Due 2:00 PM</small>
+          </li>
+          <li>
+            <span class="priority medium">Medium</span>
+            <strong>Prepare Q4 sales pipeline presentation</strong>
+            <small>Due Tomorrow</small>
+          </li>
+          <li>
+            <span class="priority low">Low</span>
+            <strong>Update contact info for new accounts</strong>
+            <small>This Week</small>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="dashboard-section" id="interactions" aria-labelledby="interactions-title">
+      <div class="section-heading dashboard-heading">
+        <p class="eyebrow">Communication Log</p>
+        <h2 id="interactions-title">Client Interaction History</h2>
+      </div>
+      <div class="activity-log">
+        <article>
+          <time datetime="2026-09-25">25 Sep 2026</time>
+          <strong>Client Meeting Held</strong>
+          <p>Discussed custom integration requirements with Acme Corp leadership.</p>
+        </article>
+        <article>
+          <time datetime="2026-09-24">24 Sep 2026</time>
+          <strong>Proposal Delivered</strong>
+          <p>Sent updated pricing breakdown to TechVision Solutions team.</p>
+        </article>
+        <article>
+          <time datetime="2026-09-23">23 Sep 2026</time>
+          <strong>Lead Qualified</strong>
+          <p>Verified budget and timeline for Starlight Logistics account.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
