@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | SmartCRM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-body">
+  <a class="skip-link" href="#login-form">Skip to login form</a>
+
+  <header class="login-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html" aria-label="SmartCRM home">
+        <img class="brand-logo" src="logo.png" alt="SmartCRM logo">
+        <span>
+          <strong>SmartCRM</strong>
+          <small>Authorized UI Access</small>
+        </span>
+      </a>
+      <a href="index.html" class="button button-secondary">Return Home</a>
+    </div>
+  </header>
+
+  <main class="login-layout">
+    <section class="login-brief" aria-labelledby="login-title">
+      <p class="eyebrow">Enterprise CRM Workspace</p>
+      <h1 id="login-title">SmartCRM Portal</h1>
+      <p>
+        Access your enterprise CRM dashboard to manage customer records, lead pipelines,
+        deal closures, and operational task workflows in one unified view.
+      </p>
+      <ul class="security-list">
+        <li>Encrypted session authentication</li>
+        <li>Role-based permission access</li>
+        <li>Real-time operational management</li>
+      </ul>
+    </section>
+
+    <section class="login-box" aria-label="SmartCRM login form">
+      <form id="login-form" action="dashboard.html" method="get" autocomplete="off">
+        <div class="form-heading">
+          <h2>Sign In</h2>
+          <p>Authorized Account Sign In</p>
+        </div>
+
+        <label for="email">Corporate Email Address</label>
+        <input
+          id="email"
+          type="email"
+          inputmode="email"
+          autocomplete="username"
+          placeholder="name@company.com"
+          maxlength="80"
+          required>
+        <p class="field-note">Please enter your registered corporate email.</p>
+
+        <label for="password">Account Password</label>
+        <input
+          id="password"
+          type="password"
+          autocomplete="current-password"
+          placeholder="••••••••••••"
+          minlength="8"
+          maxlength="64"
+          pattern="(?=.*[A-Za-z])(?=.*[0-9])\S{8,64}"
+          title="Must contain at least 8 characters with alphanumeric credentials."
+          required>
+        <p class="field-note">Must contain at least 8 characters with alphanumeric credentials.</p>
+
+        <label class="checkbox-line" for="access-confirm">
+          <input id="access-confirm" type="checkbox" required>
+          <span>I verify authorized access to the SmartCRM system environment.</span>
+        </label>
+
+        <button class="button button-primary button-wide" type="submit">Sign In to Dashboard</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

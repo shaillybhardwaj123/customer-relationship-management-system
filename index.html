@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    window.addEventListener('DOMContentLoaded', function() {
+      if (window.location.hash) {
+        history.replaceState(null, null, window.location.pathname);
+      }
+      window.scrollTo(0, 0);
+    });
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="SmartCRM home">
+        <img class="brand-logo" src="logo.png" alt="SmartCRM logo">
+        <span>
+          <strong>SmartCRM</strong>
+          <small>Service Desk CRM</small>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#modules">Modules</a>
+        <a href="#workflow">Workflow</a>
+        <a href="login.html" class="button button-secondary">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Integrated customer management interface</p>
+          <h1>SmartCRM</h1>
+          <p>
+            A professional CRM frontend designed to organize customer records, monitor
+            leads, track deal progress, manage tasks, and maintain interaction history
+            through a clear operational dashboard.
+          </p>
+          <div class="hero-actions">
+            <a href="login.html" class="button button-primary">Proceed to Login</a>
+            <a href="#overview" class="button button-secondary">View Project Scope</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" id="overview">
+      <div class="container overview-layout">
+        <div class="overview-lead">
+          <p class="eyebrow">What We Built</p>
+          <h2>A clear frontend CRM system for customer management</h2>
+          <p>
+            SmartCRM is a clean and formal user interface that brings customer records,
+            leads, deals, interactions, tasks, and follow-ups into one organized screen flow.
+            It is designed as a frontend-only project using HTML and CSS.
+          </p>
+          <div class="overview-tags" aria-label="SmartCRM scope">
+            <span>Customer records</span>
+            <span>Lead tracking</span>
+            <span>Deal status</span>
+            <span>Follow-ups</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section modules-section" id="modules">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Core Modules</p>
+          <h2>What the SmartCRM interface manages</h2>
+        </div>
+        <div class="module-grid">
+          <article class="module-card">
+            <span class="module-mark">01</span>
+            <h3>Customer Records</h3>
+            <p>Keeps customer details, account status, and important information in one structured view.</p>
+          </article>
+          <article class="module-card">
+            <span class="module-mark">02</span>
+            <h3>Lead Monitoring</h3>
+            <p>Shows lead source, priority, stage, and progress so new opportunities are easier to follow.</p>
+          </article>
+          <article class="module-card">
+            <span class="module-mark">03</span>
+            <h3>Deal Pipeline</h3>
+            <p>Presents proposals, negotiations, approvals, and closed deals in a clear sales pipeline.</p>
+          </article>
+          <article class="module-card">
+            <span class="module-mark">04</span>
+            <h3>Interaction Log</h3>
+            <p>Stores recent calls, meetings, email notes, and communication updates for quick reference.</p>
+          </article>
+          <article class="module-card">
+            <span class="module-mark">05</span>
+            <h3>Task Control</h3>
+            <p>Organizes pending activities, priorities, assigned work, and progress status in one place.</p>
+          </article>
+          <article class="module-card">
+            <span class="module-mark">06</span>
+            <h3>Follow-up Reminders</h3>
+            <p>Highlights due follow-ups so customer actions are not missed or delayed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-muted" id="workflow">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Workflow</p>
+          <h2>From customer record to follow-up action</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div>
+              <strong>Register Customer Information</strong>
+              <span>Maintain clear customer details and account classification.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Capture Leads</strong>
+              <span>Track lead source, interest level, and current status.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Move Deals Through Stages</strong>
+              <span>Review pipeline progress and identify pending approvals.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Record Interactions</strong>
+              <span>Keep a visible history of customer communication.</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Complete Tasks and Follow-ups</strong>
+              <span>Use reminders and status indicators to support timely action.</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="navbar footer-inner">
+      <span>SmartCRM Customer Relationship Management System</span>
+      <div class="footer-links" style="display: flex; gap: 1.5rem; align-items: center;">
+        <a href="index.html">Home</a>
+        <a href="login.html">Sign In</a>
+        <a href="#main">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
